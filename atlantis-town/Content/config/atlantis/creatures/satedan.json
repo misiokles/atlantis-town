@@ -80,7 +80,7 @@
 			"always lucky" : {
 				"type" : "LUCK",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"no melee penalty" : {
 				"type" : "NO_MELEE_PENALTY"

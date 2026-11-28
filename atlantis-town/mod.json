@@ -3,7 +3,7 @@
 	"description" : "New town based on Heroes3 ERA mod",
 	"author" : "",
 	"contact" : "",
-	"version" : "0.6.5",
+	"version" : "0.6.6",
 	"modType" : "Town",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
@@ -11,6 +11,9 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.6.6" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST."
+		],
 		"0.6.5" : [
 			"Update to vcmi-1.8 format"
 		],
