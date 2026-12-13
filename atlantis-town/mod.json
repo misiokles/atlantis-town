@@ -3,7 +3,7 @@
 	"description" : "New town based on Heroes3 ERA mod",
 	"author" : "",
 	"contact" : "",
-	"version" : "0.6.6",
+	"version" : "0.6.7",
 	"modType" : "Town",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
@@ -11,6 +11,7 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.6.7" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events."],
 		"0.6.6" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST."
 		],
